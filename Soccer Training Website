@@ -1,0 +1,301 @@
+import React from "react";
+
+// Single-file React + Tailwind landing page for a kids soccer training service.
+// Replace placeholder images in /public or with your own URLs.
+
+export default function KidsSoccerLanding() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white text-gray-900">
+      {/* NAV */}
+      <header className="max-w-6xl mx-auto p-6 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <div className="w-12 h-12 rounded-full bg-green-600 flex items-center justify-center text-white font-bold">
+            KS
+          </div>
+          <div>
+            <h1 className="text-lg font-semibold">Kicks Kidz Soccer</h1>
+            <p className="text-sm text-gray-600">
+              Fun. Safe. Skill-first training for ages 4–14
+            </p>
+          </div>
+        </div>
+        <nav className="hidden md:flex gap-6 items-center text-sm">
+          <a href="#programs" className="hover:text-green-700">
+            Programs
+          </a>
+          <a href="#schedule" className="hover:text-green-700">
+            Schedule
+          </a>
+          <a href="#coaches" className="hover:text-green-700">
+            Coaches
+          </a>
+          <a href="#pricing" className="hover:text-green-700">
+            Pricing
+          </a>
+          <a
+            href="#contact"
+            className="px-4 py-2 bg-green-600 text-white rounded-md shadow"
+          >
+            Book a Free Trial
+          </a>
+        </nav>
+      </header>
+
+      {/* HERO */}
+      <section className="bg-[url('/images/hero.jpg')] bg-cover bg-center py-20">
+        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+          <div className="bg-white/80 backdrop-blur-md p-8 rounded-xl shadow-lg w-full md:w-1/2">
+            <h2 className="text-3xl font-extrabold">Train. Play. Grow.</h2>
+            <p className="mt-3 text-gray-700">
+              Age-appropriate soccer training that builds confidence,
+              coordination, and teamwork. Kids learn technical skills through
+              playful, game-based drills.
+            </p>
+            <ul className="mt-4 space-y-2 text-sm">
+              <li>• Certified youth coaches</li>
+              <li>• Small-group sessions (6–10 players)</li>
+              <li>• Safe outdoor turf fields</li>
+            </ul>
+            <div className="mt-6 flex gap-3">
+              <a
+                href="#contact"
+                className="px-4 py-2 bg-green-600 text-white rounded-md"
+              >
+                Book Free Trial
+              </a>
+              <a
+                href="#programs"
+                className="px-4 py-2 border border-green-600 rounded-md"
+              >
+                See Programs
+              </a>
+            </div>
+          </div>
+
+          <div className="w-full md:w-1/2">
+            <div className="rounded-xl overflow-hidden shadow-xl">
+              <img
+                alt="kids soccer"
+                src="/images/hero-illustration.jpg"
+                className="w-full h-64 object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PROGRAMS */}
+      <section id="programs" className="max-w-6xl mx-auto px-6 py-12">
+        <h3 className="text-2xl font-bold">Programs</h3>
+        <p className="text-gray-600 mt-2">
+          We offer structured programs that match age and ability.
+        </p>
+        <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="p-6 bg-white rounded-xl shadow">
+            <h4 className="font-semibold">Mini Kickers (4–6)</h4>
+            <p className="text-sm text-gray-600 mt-2">
+              Focus on motor skills, balance, and basic ball familiarity through
+              play.
+            </p>
+            <ul className="mt-3 text-xs space-y-1 text-gray-700">
+              <li>• 45-minute classes</li>
+              <li>• Parent-friendly activities</li>
+              <li>• Emphasis on fun</li>
+            </ul>
+          </div>
+
+          <div className="p-6 bg-white rounded-xl shadow">
+            <h4 className="font-semibold">Youth Development (7–10)</h4>
+            <p className="text-sm text-gray-600 mt-2">
+              Technical building blocks: dribbling, passing, shooting, and game
+              IQ.
+            </p>
+            <ul className="mt-3 text-xs space-y-1 text-gray-700">
+              <li>• 60-minute sessions</li>
+              <li>• Small sided games</li>
+              <li>• Weekly skill tracker</li>
+            </ul>
+          </div>
+
+          <div className="p-6 bg-white rounded-xl shadow">
+            <h4 className="font-semibold">Advanced Academy (11–14)</h4>
+            <p className="text-sm text-gray-600 mt-2">
+              Position-specific coaching, athletic development, and competitive
+              matches.
+            </p>
+            <ul className="mt-3 text-xs space-y-1 text-gray-700">
+              <li>• Strength & speed drills</li>
+              <li>• Video feedback</li>
+              <li>• Tournament prep</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* SCHEDULE */}
+      <section id="schedule" className="bg-white/50 py-10">
+        <div className="max-w-6xl mx-auto px-6">
+          <h3 className="text-2xl font-bold">Weekly Schedule</h3>
+          <p className="text-gray-600 mt-2">
+            Flexible times for school and weekend families.
+          </p>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 bg-white rounded shadow">
+              <h5 className="font-semibold">Mon & Wed</h5>
+              <p className="text-sm text-gray-600">
+                4:00pm – 5:00pm • Mini Kickers
+              </p>
+            </div>
+            <div className="p-4 bg-white rounded shadow">
+              <h5 className="font-semibold">Tue & Thu</h5>
+              <p className="text-sm text-gray-600">
+                5:00pm – 6:00pm • Youth Development
+              </p>
+            </div>
+            <div className="p-4 bg-white rounded shadow">
+              <h5 className="font-semibold">Saturday</h5>
+              <p className="text-sm text-gray-600">
+                9:00am – 11:00am • Mixed Sessions & Games
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* COACHES */}
+      <section id="coaches" className="max-w-6xl mx-auto px-6 py-12">
+        <h3 className="text-2xl font-bold">Meet Our Coaches</h3>
+        <p className="text-gray-600 mt-2">
+          Certified, first-aid trained, and experienced with kids.
+        </p>
+        <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          {[1, 2, 3].map((id) => (
+            <div
+              key={id}
+              className="bg-white p-6 rounded-xl shadow flex flex-col items-center text-center"
+            >
+              <div className="w-28 h-28 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+                <img
+                  src={`/images/coach-${id}.jpg`}
+                  alt={`coach ${id}`}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <h4 className="mt-4 font-semibold">Coach Alex</h4>
+              <p className="text-sm text-gray-600 mt-1">
+                UEFA C • Youth Specialist
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* PRICING */}
+      <section id="pricing" className="bg-white/50 py-10">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h3 className="text-2xl font-bold">Pricing</h3>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-6 bg-white rounded-xl shadow">
+              <h4 className="font-semibold">Drop-in</h4>
+              <p className="text-xl font-bold mt-2">$18 / class</p>
+            </div>
+            <div className="p-6 bg-white rounded-xl shadow border-2 border-green-600">
+              <h4 className="font-semibold">Monthly</h4>
+              <p className="text-xl font-bold mt-2">$120 / month</p>
+            </div>
+            <div className="p-6 bg-white rounded-xl shadow">
+              <h4 className="font-semibold">Season Pass</h4>
+              <p className="text-xl font-bold mt-2">$320</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section id="contact" className="max-w-6xl mx-auto px-6 py-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h3 className="text-2xl font-bold">Get in touch</h3>
+            <p className="text-gray-600 mt-2">
+              Questions? Sign up for a free trial or ask about team packages.
+            </p>
+            <form className="mt-6 space-y-4 bg-white p-6 rounded-xl shadow">
+              <div>
+                <label className="block text-sm font-medium">Parent name</label>
+                <input
+                  className="mt-1 block w-full border rounded-md p-2"
+                  placeholder="Jane Doe"
+                />
+              </div>
+              <div>
+                <label className="block text-sm font-medium">
+                  Child name & age
+                </label>
+                <input
+                  className="mt-1 block w-full border rounded-md p-2"
+                  placeholder="Sam — 8 yrs"
+                />
+              </div>
+              <div>
+                <label className="block text-sm font-medium">Message</label>
+                <textarea
+                  className="mt-1 block w-full border rounded-md p-2"
+                  rows={4}
+                  placeholder="Preferred days, questions..."
+                ></textarea>
+              </div>
+              <div className="flex items-center justify-between">
+                <button
+                  type="button"
+                  className="px-4 py-2 bg-green-600 text-white rounded-md"
+                >
+                  Send Message
+                </button>
+                <span className="text-xs text-gray-500">
+                  We reply within 24 hours
+                </span>
+              </div>
+            </form>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <div className="p-6 bg-white rounded-xl shadow">
+              <h4 className="font-semibold">Location</h4>
+              <p className="text-sm text-gray-600 mt-2">
+                Greenwood Park Turf • 123 Main St.
+              </p>
+            </div>
+            <div className="p-6 bg-white rounded-xl shadow">
+              <h4 className="font-semibold">Contact</h4>
+              <p className="text-sm text-gray-600 mt-2">
+                info@kickskidz.com • (555) 123-4567
+              </p>
+            </div>
+            <div className="p-6 bg-white rounded-xl shadow">
+              <h4 className="font-semibold">What to bring</h4>
+              <p className="text-sm text-gray-600 mt-2">
+                Shin guards, water bottle, and a positive attitude!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-green-800 text-white py-6 mt-12">
+        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+          <div>
+            <strong>Kicks Kidz Soccer</strong>
+            <div className="text-sm text-green-200">
+              Building better players and brighter kids.
+            </div>
+          </div>
+          <div className="text-sm mt-4 md:mt-0">
+            © {new Date().getFullYear()} Kicks Kidz • All rights reserved
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
